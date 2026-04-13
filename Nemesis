@@ -1,4 +1,7 @@
-#include <Stdio.h>
-#include <Math.h>
-int main()
-//
+#include <stdio.h>
+#include <math.h>
+int main ()
+{
+  printf("Testing\n"); //...
+  return 0;
+}
